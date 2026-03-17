@@ -1,6 +1,6 @@
 # IMPL Assignment Erasing
 
-This assignment is about teaching a robot a motion along a surface and then execute this movement to erase a previously drawn image.
+This group assignment for a TUM practical course is about teaching a robot a motion along a surface and then execute this movement to erase a previously drawn image.
 For that a Franka Research 3 robot is used holding a 3D printed tool, covered in cloth to clean and polish the drawing surface of a dry-erase whiteboard. 
 
 <img src="franka_erasing_setup.jpeg" alt="erasing setup" width="50%">
